@@ -385,8 +385,8 @@ MonoBehaviour:
   m_text: Bombs require line of sight to damage you. Hiding behind a tree from a
     nuke works.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -519,8 +519,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Coastline
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6b416d331c0312c458eac97cf1726907, type: 2}
-  m_sharedMaterial: {fileID: 2764519967253577603, guid: 6b416d331c0312c458eac97cf1726907, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -544,7 +544,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 92.32
+  m_fontSize: 79.5
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -760,8 +760,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 0:00
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -785,7 +785,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40.1
+  m_fontSize: 31.9
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1368,8 +1368,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Welcome to Bomb Survival!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1393,7 +1393,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 38.45
+  m_fontSize: 28.95
   m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2198,8 +2198,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: hard|4.5
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6b416d331c0312c458eac97cf1726907, type: 2}
-  m_sharedMaterial: {fileID: 2764519967253577603, guid: 6b416d331c0312c458eac97cf1726907, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2223,7 +2223,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25
+  m_fontSize: 18.8
   m_fontSizeBase: 16.83
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -3193,8 +3193,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Event Name
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3218,7 +3218,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 53.55
+  m_fontSize: 40.3
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -3618,8 +3618,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -122.5, y: 13.4}
-  m_SizeDelta: {x: 73.3668, y: 13.0217}
+  m_AnchoredPosition: {x: -123.6818, y: 9.9554}
+  m_SizeDelta: {x: 71.0033, y: 19.911}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1332220068
 MonoBehaviour:
@@ -3643,8 +3643,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: INTENSITY
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3668,7 +3668,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13
+  m_fontSize: 14.95
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -4144,8 +4144,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: CLASSIC
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6b416d331c0312c458eac97cf1726907, type: 2}
-  m_sharedMaterial: {fileID: 2764519967253577603, guid: 6b416d331c0312c458eac97cf1726907, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4169,7 +4169,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25
+  m_fontSize: 18.8
   m_fontSizeBase: 16.83
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -10054,8 +10054,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 128.69995, y: 13.4}
-  m_SizeDelta: {x: 73.3668, y: 13.0217}
+  m_AnchoredPosition: {x: 128.69995, y: 9.9554}
+  m_SizeDelta: {x: 73.3668, y: 19.911}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1819263009
 MonoBehaviour:
@@ -10079,8 +10079,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: GAME MODE
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10104,7 +10104,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13
+  m_fontSize: 14.95
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -10416,8 +10416,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Event Description
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
-  m_sharedMaterial: {fileID: 1083310849961159206, guid: eeeac2401c97457438ecd3f63d82aef9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
+  m_sharedMaterial: {fileID: -6830368701936242869, guid: 6cf7d7419ab3930498a1c41e8724661c, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10441,7 +10441,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 33.2
+  m_fontSize: 24.95
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1

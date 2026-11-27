@@ -149,7 +149,7 @@ public class GameplayLoop : MonoBehaviour
     {
         Intensity = v;
         SetIntensityColor();
-        intensityText.text = $"{GetIntensityText()}|{Intensity}";
+        intensityText.text = $"{GetIntensityText()} | {Intensity}";
         SceneControl.instance.SetSkybox(Intensity > 5);
     }
 
