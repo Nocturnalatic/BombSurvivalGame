@@ -42108,7 +42108,7 @@ MonoBehaviour:
   healthTickImage: {fileID: 1152410685}
   hardcoreMode: 0
   state: 0
-  voicePack: {fileID: 11400000, guid: 0b96ce0190b6bc44db1346f976ffefe2, type: 2}
+  voicePack: {fileID: 11400000, guid: b27944e7489bbfd4890cc8281be8257e, type: 2}
   skillReady: {fileID: 7027548235613715385}
   acidSizzle: {fileID: 1967981585}
   fireIgnite: {fileID: 174100493}
